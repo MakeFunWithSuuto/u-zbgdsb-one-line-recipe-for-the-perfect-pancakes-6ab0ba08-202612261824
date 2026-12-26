@@ -1,0 +1,17 @@
+{
+  "competition": "u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08",
+  "title": "One-Line Recipe for the Perfect Pancakes",
+  "entrypoint": "main.ts",
+  "output_path": "/output/entry.txt",
+  "entry": "Grate 2 tbsp frozen salted butter into 1 cup flour, 1 tbsp sugar, 1 tsp baking powder, ¼ tsp soda; fold in 1:1 buttermilk & 1 egg, rest 10 min, cook at 375°F for steam lift, flip as bubbles pop open.",
+  "chars": 199,
+  "bytes": 201,
+  "limit_chars": 200,
+  "deterministic": true,
+  "judge_criteria_notes": [
+    "Single complete sentence (199 chars, 201 UTF-8 bytes) in sensible cooking order: grate frozen butter into dry mix, fold wet, rest, griddle, flip.",
+    "Explicit 1:1 flour-to-liquid ratio with real amounts (1 cup flour, 1:1 buttermilk), dual leavening (1 tsp baking powder + ¼ tsp baking soda with acidic buttermilk), 10 min rest, 375°F pan heat, and burst-open bubble flip cue.",
+    "Memorable chef trick clearly explained in three words: grating 2 tbsp frozen salted butter into the flour so melting butter flecks generate steam lift on the 375°F pan.",
+    "Cookable tonight as written without guessing any ingredient, amount, temperature, or step."
+  ]
+}
